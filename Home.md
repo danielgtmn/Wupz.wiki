@@ -41,6 +41,3 @@ This wiki provides detailed information about installing, configuring, and using
 - Check the [Troubleshooting](Troubleshooting) page for common issues
 - Visit the [FAQ](FAQ) for quick answers
 - Submit issues on [GitHub Issues](https://github.com/yourusername/wupz/issues)
-
----
-*Last updated: [Current Date]* 
